@@ -11,7 +11,7 @@ permalink: /resume/
 
 # Ian Kelley
 
-**Senior Technical Writer | Documentation Strategy & AI Enablement**
+<p><strong>Senior Technical Writer | AI Enablement &amp; Project Leadership</strong></p>
 
 Lakeville, Minnesota
 
