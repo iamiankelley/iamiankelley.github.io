@@ -15,6 +15,16 @@ permalink: /resume/
 
 Lakeville, Minnesota
 
+Lakeville, Minnesota
+
+<p>
+    <a class="download-button"
+       href="{{ '/assets/Ian_Kelley_Resume.pdf' | relative_url }}"
+       download="Ian_Kelley_Resume.pdf">
+        Download résumé (PDF)
+    </a>
+</p>
+
 ## Professional summary
 
 Technical communication professional with more than nine years
