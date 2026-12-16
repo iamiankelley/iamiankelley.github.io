@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title | default: site.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="author" content="{{ site.author | escape }}">
+
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="site-brand" href="{{ '/' | relative_url }}">
+                Ian Kelley
+            </a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+                <a href="{{ '/' | relative_url }}#selected-projects">Work</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main-content" class="container main-content">
+        {{ content }}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <p>
+                &copy; {{ site.time | date: '%Y' }} Ian Kelley
+            </p>
+
+            <p>
+                Technical Communication |
+                Documentation Strategy |
+                AI Enablement
+            </p>
+
+            <p class="footer-note">
+                Built with GitHub Pages, Jekyll, and Markdown.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
