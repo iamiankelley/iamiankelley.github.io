@@ -302,6 +302,10 @@ img {
    9. FOOTER
    ======================================== */
 
+/* ========================================
+   9. FOOTER
+   ======================================== */
+
 .site-footer {
     background: var(--color-navy);
     color: #d5e0e9;
@@ -317,7 +321,32 @@ img {
     color: var(--color-teal-light);
 }
 
-.footer-note {
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: var(--color-teal-light);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-links a:focus-visible {
+    outline: 3px solid var(--color-teal-light);
+    outline-offset: 4px;
+}
+
+.footer-note,
+.footer-credit {
     font-size: 0.8rem;
     color: #b8c7d5;
 }
