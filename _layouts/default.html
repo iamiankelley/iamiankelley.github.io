@@ -29,6 +29,7 @@
     <a href="{{ '/' | relative_url }}#selected-projects">Work</a>
     <a href="{{ '/about/' | relative_url }}">About</a>
     <a href="{{ '/resume/' | relative_url }}">Résumé</a>
+    <a href="{{ '/contact/' | relative_url }}">Contact</a>
 </nav>
 
         </div>
@@ -39,24 +40,31 @@
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-inner">
+    <div class="container footer-inner">
+        <p>
+            &copy; {{ site.time | date: '%Y' }} Ian Kelley
+        </p>
 
-            <p>
-                &copy; {{ site.time | date: '%Y' }} Ian Kelley
-            </p>
+        <p>
+            Technical Communication &middot;
+            Documentation Strategy &middot;
+            AI Enablement
+        </p>
 
-            <p>
-                Technical Communication |
-                Documentation Strategy |
-                AI Enablement
-            </p>
+        <nav class="footer-links" aria-label="Contact links">
+            <a href="mailto:iamiankelley@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/ian-kelley-ik/">
+                LinkedIn
+            </a>
+            <a href="{{ '/resume/' | relative_url }}">Résumé</a>
+            <a href="{{ '/contact/' | relative_url }}">Contact</a>
+        </nav>
 
-            <p class="footer-note">
-                Built with GitHub Pages, Jekyll, and Markdown.
-            </p>
-
-        </div>
-    </footer>
+        <p class="footer-credit">
+            Built with GitHub Pages, Jekyll, and Markdown.
+        </p>
+    </div>
+</footer>
 
 </body>
 </html>
