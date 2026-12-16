@@ -104,7 +104,7 @@ July 2017 – December 2026 | Minneapolis, Minnesota
   as part of a 120-topic acquired product documentation
   migration.
 
-**Related work:**
+<p><strong>Related work:</strong></p>
 
 - [Enterprise Product Release Documentation](/projects/release-documentation/)
 - [Documentation Across the Product Lifecycle](/projects/work-order-mass-edit/)
@@ -131,7 +131,7 @@ July 2017 – December 2026 | Minneapolis, Minnesota
   documentation practices while maintaining established
   quality standards.
 
-**Related work:**
+<p><strong>Related work:</strong></p>
 
 - [AI-Powered Documentation Transformation](/projects/ai-documentation/)
 
@@ -181,7 +181,7 @@ July 2017 – December 2026 | Minneapolis, Minnesota
 
 ### DoApp Inc.
 
-**Co-Founder & Director of Business Development**
+<p><strong>Co-Founder &amp; Director of Business Development</strong></p>
 
 January 2008 – October 2011 | Minneapolis, Minnesota
 
