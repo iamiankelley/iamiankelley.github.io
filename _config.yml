@@ -1,0 +1,24 @@
+# Website identity
+title: Ian Kelley
+description: Technical Communication, Documentation Strategy, and AI Enablement
+author: Ian Kelley
+
+# Website address
+url: "https://iamiankelley.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+encoding: UTF-8
+
+# Default page settings
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Files excluded from publishing
+exclude:
+  - README.md
+  - LICENSE
