@@ -405,3 +405,26 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+/* Resume download button */
+
+.download-button {
+    display: inline-block;
+    background-color: #286779;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 12px 0;
+}
+
+.download-button:hover {
+    background-color: #142536;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.download-button:focus-visible {
+    outline: 3px solid #286779;
+    outline-offset: 4px;
+}
