@@ -140,7 +140,7 @@ not reproduced in this portfolio.*
 
 ## Professional philosophy
 
-> Documentation is part of the product, not an afterthought.
+> Without documentation, there is no product.
 
 Technical communicators bring a distinct perspective to
 product development. By translating requirements into
