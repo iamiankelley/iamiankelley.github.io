@@ -7,7 +7,7 @@ description: Rapid development of a customized AI documentation workflow incorpo
 
 <div class="case-study" markdown="1">
 
-<p class="eyebrow">Case study 005 | AI enablement and documentation leadership</p>
+<p class="eyebrow">AI Enablement and Documentation Leadership</p>
 
 # AI Agent Development and Documentation Quality Assurance
 
