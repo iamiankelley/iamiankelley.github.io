@@ -95,9 +95,11 @@ This allows the system to prioritize claims by estimated damage severity and aut
 
 - **Adjuster Queue Badges:** A new severity badge appears in the adjuster queue to help with prioritization:
 
-  - Low: Below 0.4
-  - Medium: 0.4 through 0.7
-  - High: Above 0.7
+    - Low: Below 0.4
+  - Medium: 0.4 through 0.8
+  - High: Above 0.8
+
+  **Verification note:** These badge thresholds reflect the original assessment submission. Engineering confirmation is required before production publication.
 
 - **Fast Track Auto-Routing:** Claims are automatically assigned to the `FAST_TRACK` queue if they meet all of the following criteria:
 
@@ -113,7 +115,7 @@ This allows the system to prioritize claims by estimated damage severity and aut
 - **Latency:** Scoring has a reported p95 completion time of 40 seconds after the final photo upload. The API field remains null until scoring is complete.
 - **Default Threshold:** The default `fasttrack_threshold` is 0.8.
 
-**Note:** The configurable Fast Track routing threshold is separate from the severity badge thresholds.
+**Verification note:** The configurable Fast Track routing threshold and severity badge thresholds represent distinct product behaviors. The original assessment identified conflicting information about the default routing threshold. Both sets of values require engineering confirmation before production publication.
 
 ### Requirements and limitations
 
@@ -182,13 +184,15 @@ A subsequent review conducted while preparing this portfolio identified addition
 
 The portfolio adaptations incorporate the following changes:
 
-- Distinguished severity badge thresholds from the configurable routing threshold.
-- Clarified the difference between feature activation and administrator configuration.
-- Expanded troubleshooting guidance to address all routing criteria.
+- Identified severity badge thresholds and the default routing threshold as separate verification requirements.
+- Clarified the distinction between feature activation and administrator configuration.
+- Expanded troubleshooting guidance to address all documented routing criteria.
 - Distinguished intended operational benefits from measured results.
 - Clarified the interpretation of model evaluation statistics.
 
 These changes were made after the assessment and are not represented as part of the original 90-minute submission.
+
+The original assessment source materials are no longer accessible. Technical values have therefore been retained from the original submission, with outstanding verification requirements explicitly identified.
 
 The retrospective reinforces an important principle: AI-assisted drafting and editorial review do not eliminate the need for authoritative product verification.
 
