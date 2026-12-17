@@ -15,7 +15,6 @@ permalink: /resume/
 
 Lakeville, Minnesota
 
-Lakeville, Minnesota
 
 <p>
     <a class="download-button"
