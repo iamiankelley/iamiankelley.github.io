@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 420 680"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">AI-enabled documentation workflow</title>
+    <desc id="description">
+        Jira requirements feed specialized epic-level,
+        story-level, and bug-specific drafting agents.
+        Product-aligned refinement and standards validation
+        are followed by human editing, source-code-assisted
+        validation, human final QA, peer review, and publication.
+        Estimated effort is approximately six hours per release.
+    </desc>
+
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8"
+                refX="7" refY="4" orient="auto">
+            <path d="M0 0 L8 4 L0 8 Z" fill="#8294a4"/>
+        </marker>
+    </defs>
+
+    <rect width="420" height="680" rx="8" fill="#ffffff"/>
+
+    <g font-family="Arial, sans-serif" text-anchor="middle">
+
+        <text x="210" y="30" font-size="13"
+              font-weight="bold" fill="#526375">
+            AFTER AI INTEGRATION
+        </text>
+
+        <rect x="60" y="50" width="300" height="42"
+              rx="6" fill="#142536"/>
+
+        <text x="210" y="76" fill="#ffffff" font-size="14">
+            Jira development requirements
+        </text>
+
+        <g stroke="#8294a4" stroke-width="1.5" fill="none">
+            <path d="M210 92 V108 H75 V126"
+                  marker-end="url(#arrow)"/>
+            <path d="M210 108 V126"
+                  marker-end="url(#arrow)"/>
+            <path d="M210 108 H345 V126"
+                  marker-end="url(#arrow)"/>
+        </g>
+
+        <g fill="#dceef2" stroke="#286779">
+            <rect x="10" y="130" width="130" height="54" rx="6"/>
+            <rect x="145" y="130" width="130" height="54" rx="6"/>
+            <rect x="280" y="130" width="130" height="54" rx="6"/>
+        </g>
+
+        <g fill="#142536" font-size="13">
+            <text x="75" y="151" font-weight="bold">Epic-level</text>
+            <text x="75" y="168">drafting agent</text>
+
+            <text x="210" y="151" font-weight="bold">Story-level</text>
+            <text x="210" y="168">drafting agent</text>
+
+            <text x="345" y="151" font-weight="bold">Bug-specific</text>
+            <text x="345" y="168">drafting agent</text>
+        </g>
+
+        <g stroke="#8294a4" stroke-width="1.5" fill="none">
+            <path d="M75 184 V201 H210"/>
+            <path d="M345 184 V201 H210"/>
+            <path d="M210 184 V218"
+                  marker-end="url(#arrow)"/>
+        </g>
+
+        <!-- AI-assisted stages -->
+
+        <g fill="#dceef2" stroke="#286779">
+            <rect x="30" y="222" width="360" height="40" rx="6"/>
+            <rect x="30" y="282" width="360" height="40" rx="6"/>
+            <rect x="30" y="402" width="360" height="40" rx="6"/>
+        </g>
+
+        <!-- Human-led stages -->
+
+        <g fill="#eef2f6" stroke="#a9b9c7">
+            <rect x="30" y="342" width="360" height="40" rx="6"/>
+            <rect x="30" y="462" width="360" height="40" rx="6"/>
+            <rect x="30" y="522" width="360" height="40" rx="6"/>
+        </g>
+
+        <g fill="#142536" font-size="14">
+            <text x="210" y="247">Product-aligned content refinement</text>
+            <text x="210" y="307">Standards and accessibility agent</text>
+            <text x="210" y="367">Human editing and product validation</text>
+            <text x="210" y="427">Source-code-assisted validation</text>
+            <text x="210" y="487">Human final QA and peer review</text>
+            <text x="210" y="547">Publish documentation</text>
+        </g>
+
+        <g stroke="#8294a4" stroke-width="1.5"
+           marker-end="url(#arrow)">
+            <path d="M210 262 V278"/>
+            <path d="M210 322 V338"/>
+            <path d="M210 382 V398"/>
+            <path d="M210 442 V458"/>
+            <path d="M210 502 V518"/>
+        </g>
+
+        <rect x="30" y="582" width="360" height="40"
+              rx="6" fill="#286779"/>
+
+        <text x="210" y="607" fill="#ffffff"
+              font-size="14" font-weight="bold">
+            Approximately 6 hours per release
+        </text>
+
+        <!-- Legend -->
+
+        <rect x="30" y="642" width="16" height="16"
+              rx="3" fill="#dceef2" stroke="#286779"/>
+
+        <text x="54" y="654" font-size="12"
+              text-anchor="start" fill="#526375">
+            AI-assisted
+        </text>
+
+        <rect x="190" y="642" width="16" height="16"
+              rx="3" fill="#eef2f6" stroke="#a9b9c7"/>
+
+        <text x="214" y="654" font-size="12"
+              text-anchor="start" fill="#526375">
+            Human-led / publishing
+        </text>
+
+    </g>
+</svg>
