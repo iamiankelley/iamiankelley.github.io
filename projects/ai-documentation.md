@@ -115,6 +115,59 @@ To support consistent and responsible adoption, I also
 developed departmental AI governance, reusable documentation
 templates, and training resources.
 
+## Workflow transformation
+
+The following diagrams compare the traditional documentation
+process with the AI-enabled workflow I developed.
+
+The transformation replaced repetitive research, drafting,
+and standards validation activities with specialized AI
+agents while preserving human editorial accountability,
+technical validation, and peer review.
+
+<div class="workflow-comparison">
+
+    <figure class="workflow-figure">
+        <img
+            src="{{ '/assets/diagrams/traditional-workflow.svg' | relative_url }}"
+            alt="Traditional documentation workflow: Jira review,
+            requirements gathering, developer consultation,
+            manual drafting, technical validation, editorial
+            standards review, human peer review, and publication.
+            Estimated effort: 40 to 60 hours per release."
+            loading="lazy">
+        <figcaption>
+            Traditional documentation workflow:
+            manual research, drafting, and validation.
+        </figcaption>
+    </figure>
+
+    <figure class="workflow-figure">
+        <img
+            src="{{ '/assets/diagrams/ai-enabled-workflow.svg' | relative_url }}"
+            alt="AI-enabled documentation workflow: specialized
+            epic, story, and bug drafting agents, product-aligned
+            refinement, standards and accessibility validation,
+            human editing, source-code-assisted validation,
+            human final QA, peer review, and publication.
+            Estimated effort: approximately six hours per release."
+            loading="lazy">
+        <figcaption>
+            AI-enabled documentation workflow:
+            specialized agents with human editorial accountability.
+        </figcaption>
+    </figure>
+
+</div>
+
+These workflows illustrate an estimated 85–90% reduction
+in documentation production time per release.
+
+The objective was not to eliminate the technical writer.
+It was to redirect the writer's time toward higher-value
+activities, including technical validation, content quality,
+knowledge optimization, and customer experience.
+
 ## Results
 
 The redesigned workflow increased my documentation production
