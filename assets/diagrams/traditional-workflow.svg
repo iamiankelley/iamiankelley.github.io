@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 420 600"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">Traditional documentation workflow</title>
+    <desc id="description">
+        Eight sequential steps from Jira requirements review
+        through manual drafting, validation, peer review,
+        and publication. Estimated effort is 40 to 60 hours
+        per release.
+    </desc>
+
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8"
+                refX="7" refY="4" orient="auto">
+            <path d="M0 0 L8 4 L0 8 Z" fill="#8294a4"/>
+        </marker>
+    </defs>
+
+    <rect width="420" height="600" rx="8" fill="#ffffff"/>
+
+    <g font-family="Arial, sans-serif" text-anchor="middle">
+
+        <text x="210" y="30" font-size="13"
+              font-weight="bold" fill="#526375">
+            BEFORE AI INTEGRATION
+        </text>
+
+        <g fill="#eef2f6" stroke="#a9b9c7">
+            <rect x="30" y="50" width="360" height="42" rx="6"/>
+            <rect x="30" y="112" width="360" height="42" rx="6"/>
+            <rect x="30" y="174" width="360" height="42" rx="6"/>
+            <rect x="30" y="236" width="360" height="42" rx="6"/>
+            <rect x="30" y="298" width="360" height="42" rx="6"/>
+            <rect x="30" y="360" width="360" height="42" rx="6"/>
+            <rect x="30" y="422" width="360" height="42" rx="6"/>
+            <rect x="30" y="484" width="360" height="42" rx="6"/>
+        </g>
+
+        <g fill="#142536" font-size="14">
+            <text x="210" y="76">Review Jira epics, stories, and bugs</text>
+            <text x="210" y="138">Gather product requirements</text>
+            <text x="210" y="200">Consult product owners and developers</text>
+            <text x="210" y="262">Manually draft documentation</text>
+            <text x="210" y="324">Technical validation</text>
+            <text x="210" y="386">Manual editorial standards review</text>
+            <text x="210" y="448">Human peer review</text>
+            <text x="210" y="510">Publish documentation</text>
+        </g>
+
+        <g stroke="#8294a4" stroke-width="1.5"
+           marker-end="url(#arrow)">
+            <path d="M210 92 V108"/>
+            <path d="M210 154 V170"/>
+            <path d="M210 216 V232"/>
+            <path d="M210 278 V294"/>
+            <path d="M210 340 V356"/>
+            <path d="M210 402 V418"/>
+            <path d="M210 464 V480"/>
+        </g>
+
+        <rect x="30" y="546" width="360" height="40"
+              rx="6" fill="#142536"/>
+
+        <text x="210" y="571" fill="#ffffff"
+              font-size="14" font-weight="bold">
+            40–60 hours per release (estimated)
+        </text>
+
+    </g>
+</svg>
