@@ -80,6 +80,22 @@ content improvement.
 
 ### Before and after
 
+The following diagrams compare the traditional documentation
+process with the AI-enabled workflow I developed.
+
+<div class="workflow-comparison" markdown="0">
+<figure class="workflow-figure">
+<img src="/assets/diagrams/traditional-workflow.svg" alt="Traditional documentation workflow: Jira review, requirements gathering, developer consultation, manual drafting, technical validation, editorial standards review, human peer review, and publication. Estimated effort: 40 to 60 hours per release." loading="lazy" />
+<figcaption>Traditional documentation workflow: manual research, drafting, and validation.</figcaption>
+</figure>
+<figure class="workflow-figure">
+<img src="/assets/diagrams/ai-enabled-workflow.svg" alt="AI-enabled documentation workflow: specialized epic, story, and bug drafting agents, product-aligned refinement, standards and accessibility validation, human editing, source-code-assisted validation, human final QA, peer review, and publication. Estimated effort: approximately six hours per release." loading="lazy" />
+<figcaption>AI-enabled documentation workflow: specialized agents with human editorial accountability.</figcaption>
+</figure>
+</div>
+
+### Operational comparison
+
 | Traditional workflow | AI-enabled workflow |
 | --- | --- |
 | Manual investigation of development requirements | AI-assisted requirements analysis |
@@ -88,6 +104,11 @@ content improvement.
 | Repeated technical clarification | Targeted technical investigation |
 | Human editing and peer review | Human editing and peer review |
 | Approximately 40–60 hours per release | Approximately 6 hours per release |
+
+The objective was not to eliminate the technical writer.
+It was to redirect the writer's time toward higher-value
+activities, including technical validation, content quality,
+knowledge optimization, and customer experience.
 
 ## Cross-functional enablement
 
@@ -114,59 +135,6 @@ reviews remained human responsibilities.
 To support consistent and responsible adoption, I also
 developed departmental AI governance, reusable documentation
 templates, and training resources.
-
-## Workflow transformation
-
-The following diagrams compare the traditional documentation
-process with the AI-enabled workflow I developed.
-
-The transformation replaced repetitive research, drafting,
-and standards validation activities with specialized AI
-agents while preserving human editorial accountability,
-technical validation, and peer review.
-
-<div class="workflow-comparison">
-
-    <figure class="workflow-figure">
-        <img
-            src="{{ '/assets/diagrams/traditional-workflow.svg' | relative_url }}"
-            alt="Traditional documentation workflow: Jira review,
-            requirements gathering, developer consultation,
-            manual drafting, technical validation, editorial
-            standards review, human peer review, and publication.
-            Estimated effort: 40 to 60 hours per release."
-            loading="lazy">
-        <figcaption>
-            Traditional documentation workflow:
-            manual research, drafting, and validation.
-        </figcaption>
-    </figure>
-
-    <figure class="workflow-figure">
-        <img
-            src="{{ '/assets/diagrams/ai-enabled-workflow.svg' | relative_url }}"
-            alt="AI-enabled documentation workflow: specialized
-            epic, story, and bug drafting agents, product-aligned
-            refinement, standards and accessibility validation,
-            human editing, source-code-assisted validation,
-            human final QA, peer review, and publication.
-            Estimated effort: approximately six hours per release."
-            loading="lazy">
-        <figcaption>
-            AI-enabled documentation workflow:
-            specialized agents with human editorial accountability.
-        </figcaption>
-    </figure>
-
-</div>
-
-These workflows illustrate an estimated 85–90% reduction
-in documentation production time per release.
-
-The objective was not to eliminate the technical writer.
-It was to redirect the writer's time toward higher-value
-activities, including technical validation, content quality,
-knowledge optimization, and customer experience.
 
 ## Results
 
@@ -198,8 +166,10 @@ environment.
 
 ## Professional philosophy
 
-> Artificial intelligence should expand the capabilities of
-> technical communicators, not eliminate their accountability.
+> Without documentation, there is no product.
+
+Artificial intelligence should expand the capabilities of
+technical communicators, not eliminate their accountability.
 
 My approach prioritizes intelligent automation of repetitive
 activities while preserving the technical expertise, editorial
