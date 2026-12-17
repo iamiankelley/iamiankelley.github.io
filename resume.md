@@ -84,7 +84,7 @@ customer experience, and continuous improvement.
 
 ### Accruent
 
-<p><strong>Senior Technical Writer | AI Enablement & Project Leadership</strong></p>
+<p><strong>Senior Technical Writer | AI Enablement &amp; Project Leadership</strong></p>
 
 July 2017 – December 2026 | Minneapolis, Minnesota
 
