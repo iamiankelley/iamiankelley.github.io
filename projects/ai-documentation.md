@@ -13,8 +13,10 @@ permalink: /projects/ai-documentation/
 
 # AI-Powered Documentation Transformation
 
-Scaling enterprise documentation through intelligent automation
-and human editorial accountability.
+Transforming enterprise documentation operations through
+intelligent automation, workflow innovation, and human
+editorial accountability to increase production capacity
+and operational efficiency.
 
 **Expertise:** AI Enablement · Workflow Automation · Documentation
 Operations · Process Innovation · Responsible AI Adoption
@@ -25,7 +27,7 @@ Operations · Process Innovation · Responsible AI Adoption
         <span class="metric-label">Increase in annual release coverage</span>
     </div>
     <div class="metric">
-        <span class="metric-value">85–90%</span>
+        <span class="metric-value">85%</span>
         <span class="metric-label">Estimated reduction in documentation time per release</span>
     </div>
     <div class="metric">
@@ -46,7 +48,15 @@ accurate, accessible, and actionable customer-facing content.
 
 Traditional documentation workflows involved extensive manual
 investigation, information gathering, drafting, and editorial
-review. These activities limited the capacity available for
+review.
+
+Documentation effort typically ranged from an estimated
+40 to 60 hours per release, depending on the scope and
+complexity of product changes determined by the product
+owner. Documentation effort frequently approached the
+upper end of that range.
+
+These activities limited the capacity available for
 proactive content improvement and strategic documentation
 initiatives.
 
@@ -64,8 +74,8 @@ documentation requirements.
 
 | Agent or capability | Purpose |
 | --- | --- |
-| Epic-level documentation | Generate early-stage documentation from product requirements. |
-| Feature documentation | Draft content from development stories and acceptance criteria. |
+| Epic-level documentation | Generate early-stage documentation from epics (high-level development work items describing larger product initiatives). |
+| Feature documentation | Draft content from development stories (individual units of work) and acceptance criteria (conditions that define successful implementation). |
 | Bug documentation | Translate technical issue resolutions into customer-facing release notes. |
 | Product-specific refinement | Align content with product terminology and context. |
 | Writing standards | Evaluate content against departmental editorial and accessibility requirements. |
@@ -138,9 +148,14 @@ templates, and training resources.
 
 ## Results
 
-The redesigned workflow increased my documentation production
-capacity while creating additional opportunities for proactive
-content improvement.
+The redesigned workflow enabled me to support more products
+and release cycles while substantially reducing the
+documentation effort required per release.
+
+By redirecting time from repetitive research and drafting
+toward technical validation and content improvement, the
+workflow increased operational capacity while preserving
+human editorial accountability.
 
 - Increased annual release coverage from approximately
   20 to 41 releases.

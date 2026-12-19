@@ -50,7 +50,7 @@ customer experience, and continuous improvement.
         <span class="metric-label">Increase in annual release coverage</span>
     </div>
     <div class="metric">
-        <span class="metric-value">85–90%</span>
+        <span class="metric-value">85%</span>
         <span class="metric-label">Estimated reduction in documentation time per release</span>
     </div>
     <div class="metric">

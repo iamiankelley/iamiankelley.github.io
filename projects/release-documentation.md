@@ -90,6 +90,32 @@ This approach connected individual product releases to
 the ongoing maintenance and improvement of customer-facing
 documentation.
 
+## Technical investigation and product validation
+
+Development requirements and acceptance criteria provided
+a starting point for documentation, but they did not always
+accurately reflect actual product behavior.
+
+I frequently identified discrepancies between documented
+requirements and the implemented functionality. Rather than
+relying exclusively on development artifacts, I investigated
+these discrepancies through product testing in sandbox
+environments and collaboration with Product Management
+and Engineering.
+
+My validation process included:
+
+- Comparing acceptance criteria with actual product behavior.
+- Investigating configuration changes, dependencies, and
+  undocumented functionality.
+- Identifying incomplete or inaccurate technical information.
+- Validating procedures against the implemented product.
+- Resolving discrepancies before publication.
+
+This approach allowed me to contribute to product quality
+while ensuring that customer-facing documentation reflected
+how the software actually worked, not simply how it was
+intended to work.
 ## Featured example: TMS 26.10 release notes
 
 Accruent TMS is an enterprise maintenance management
@@ -110,33 +136,47 @@ topics linked from the release notes.
 
 ## Continuous content improvement
 
-Release documentation also provided an opportunity to
-identify deficiencies in existing product knowledge.
+Every product release provided an opportunity to evaluate
+and improve the existing customer knowledge base.
 
-As functionality evolved, I evaluated related documentation
-for technical accuracy, relevance, readability, and
-consistency.
+My responsibilities extended beyond documenting new
+functionality. I maintained ownership of the accuracy,
+structure, readability, and usability of the documentation
+associated with the products I supported.
 
-Where necessary, I revised or substantially rewrote
-existing topics, reorganized complex information, and
-created new content to address previously undocumented
-customer workflows.
+Depending on the scope of a product change, this included:
 
-This approach helped ensure that documentation evolved
-alongside the product rather than accumulating outdated
-or disconnected information.
+- Creating topics for previously undocumented customer
+  workflows and configuration scenarios.
+- Substantially rewriting outdated or inaccurate content.
+- Breaking complex topics into smaller, more focused topics.
+- Simplifying technical explanations and improving readability.
+- Identifying and eliminating redundant information.
+- Restructuring the table of contents to reflect changes
+  in product functionality and customer needs.
+- Maintaining consistency, accessibility, and editorial standards.
 
-## Operational scalability
+Release documentation was therefore both a communication
+deliverable and a mechanism for continuous improvement
+of the broader product knowledge base.
 
-Managing multiple enterprise products required a
-repeatable documentation process capable of supporting
-different release schedules and technical requirements.
+## Documentation ownership at scale
 
-Through standardized templates, specialized AI-assisted
-workflows, and human editorial oversight, I expanded my
-annual release coverage from approximately 20 to 41 releases.
+Supporting three enterprise products across four concurrent
+release streams and 41 scheduled annual releases required
+more than writing proficiency.
 
-This transformation is explored in greater detail in my
+It required independent ownership of documentation priorities,
+technical accuracy, content architecture, editorial quality,
+and publication readiness.
+
+Each release represented a coordinated documentation effort
+that could include new topics, substantial rewrites,
+configuration updates, and changes to the organization of
+the customer knowledge base.
+
+The operational methods I developed to support this workload
+are explored separately in my
 [AI-Powered Documentation Transformation](/projects/ai-documentation/)
 case study.
 
