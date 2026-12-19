@@ -23,10 +23,10 @@ Process Improvement
 
 <div class="metrics">
     <div class="metric">
-        <span class="metric-value">2</span>
-        <span class="metric-label">
-            Editorial recommendations per content request
-        </span>
+        <span class="metric-value">1</span>
+<span class="metric-label">
+    Preferred recommendation per interface element
+</span>
     </div>
     <div class="metric">
         <span class="metric-value">~25%</span>
@@ -242,6 +242,25 @@ additional enterprise products.
 This represented an evolution from reactive interface
 content review toward proactive, product-wide
 content standardization.
+### Product-wide standardization workflow
+
+<div class="workflow-diagram" markdown="0">
+    <figure class="workflow-figure">
+        <img
+            src="/assets/diagrams/ui-content-standardization.svg"
+            alt="Product-wide UI content standardization workflow:
+            Product Owner's root cause analysis agent, UI content
+            spreadsheet, specialized UI content agent, cross-platform
+            AI verification, approximately 25% human editorial
+            spot-check, and delivery of the reviewed content
+            inventory to Product Management."
+            loading="lazy" />
+        <figcaption>
+            Cross-functional AI collaboration, context-specific
+            content recommendations, and human editorial verification.
+        </figcaption>
+    </figure>
+</div>
 
 ## Results
 
@@ -273,6 +292,32 @@ not a measured accuracy rate. Final production deployment
 of the recommended interface changes was outside the
 scope of my completed work.*
 
+## Supporting writing sample
+
+<div class="project-card" markdown="0">
+
+    <span class="eyebrow">Illustrative sample · Content design</span>
+
+    <h3>UI Content Review Demonstration</h3>
+
+    <p>
+        An original, fictional interface content example
+        demonstrating the evolution from multiple
+        standards-compliant writing options to a single,
+        context-specific editorial recommendation.
+    </p>
+
+    <p>
+        Includes editorial comparisons, supporting rationale,
+        and human verification safeguards.
+    </p>
+
+    <a class="project-link"
+       href="/samples/ui-content-review/">
+        Explore writing sample &rarr;
+    </a>
+
+</div>
 ## Related case studies
 
 - [AI-Powered Documentation Transformation](/projects/ai-documentation/)
