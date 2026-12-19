@@ -188,6 +188,7 @@ editorial rationale.
 This established a single source of truth for
 recommended interface wording while preserving
 human verification and editorial accountability.
+
 | Capability | First-generation agent | Second-generation agent |
 | --- | --- | --- |
 | Objective | Enable independent content creation. | Establish product-wide content consistency. |
@@ -196,6 +197,7 @@ human verification and editorial accountability.
 | Editorial rationale | Explains each alternative. | Justifies the preferred recommendation. |
 | Human involvement | Designer selection and writer consultation. | Cross-platform verification and human editorial review. |
 | Knowledge management | Individual content decisions. | Single source of truth for recommended interface wording. |
+
 ## Product-wide interface content standardization
 
 The success of the self-service approach created an
