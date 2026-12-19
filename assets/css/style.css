@@ -512,3 +512,22 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
+/* ========================================
+   SINGLE WORKFLOW DIAGRAM
+   ======================================== */
+
+.workflow-diagram {
+    max-width: 640px;
+    margin: 32px auto;
+}
+
+.workflow-diagram .workflow-figure {
+    width: 100%;
+}
+
+.workflow-diagram img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
