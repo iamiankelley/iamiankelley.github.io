@@ -20,7 +20,7 @@ Lakeville, Minnesota
     <a class="download-button"
        href="{{ '/assets/Ian_Kelley_Resume.pdf' | relative_url }}"
        download="Ian_Kelley_Resume.pdf">
-        Download résumé (PDF)
+        Download resume (PDF)
     </a>
 </p>
 
