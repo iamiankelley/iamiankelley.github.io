@@ -1,7 +1,7 @@
 ---
 layout: default
 title: UI Content Review Demonstration | Ian Kelley
-description: Demonstrating the evolution from AI-assisted interface content creation to context-specific content standardization.
+description: A realistic enterprise interface writing demonstration illustrating context-specific recommendations, editorial standards, and AI-assisted content standardization.
 permalink: /samples/ui-content-review/
 ---
 
@@ -17,169 +17,209 @@ Demonstrating the evolution from AI-assisted interface
 content creation to context-specific recommendations
 that establish a single source of truth.
 
-*This fictional example illustrates the methodology I
-developed for enterprise UI content creation. It does
-not contain proprietary product content or represent
-an original company deliverable.*
+*This illustrative example is based on an actual
+enterprise product scenario. The interface mockups
+and editorial recommendations have been recreated
+for demonstration purposes.*
 
-## Scenario
+## Product context
 
-A user is attempting to save a maintenance request
-with a due date that occurs before the start date.
+An administrator needs to clear the internal system
+cache for all users to free storage space.
 
-The application requires the due date to occur on
-or after the start date.
+This operation might temporarily affect system
+performance for all users.
 
-## Original interface content
+The administrator must confirm the action before
+the cache is cleared. The system then displays a
+notification when the operation is complete.
 
-> ERROR
->
-> The inputted Due Date is invalid. Please try again.
+## Interface content analysis
 
-### Identified issues
+The original interface wording is understandable
+and technically relevant. However, subtle editorial
+improvements can make the interface more consistent,
+precise, and actionable.
 
-- The title does not identify the specific problem.
-- Capitalization is inconsistent with sentence case.
-- The wording is unnecessarily awkward.
-- The message does not explain the validation rule.
-- The user is not given a clear recovery instruction.
+<div class="ui-comparison" markdown="0">
 
-## First-generation agent: recommendation A
+    <div class="ui-example">
 
-<div class="project-card" markdown="1">
+        <h3>Illustrative original</h3>
 
-### Due date is before the start date
+        <div class="ui-dialog">
 
-Select a due date that is on or after the start date.
+            <h4>Clear system cache</h4>
+
+            <p>
+                Clearing the system cache might temporarily
+                affect performance for all users.
+            </p>
+
+            <div class="ui-dialog-actions">
+                <span class="ui-button-secondary">Cancel</span>
+                <span class="ui-button-primary">Confirm</span>
+            </div>
+
+        </div>
+
+        <div class="ui-notification">
+            Cache Cleared
+        </div>
+
+    </div>
+
+    <div class="ui-example">
+
+        <h3>Standardized recommendation</h3>
+
+        <div class="ui-dialog">
+
+            <h4>Clear system cache</h4>
+
+            <p>
+                Clearing the system cache might temporarily
+                affect performance for all users.
+            </p>
+
+            <div class="ui-dialog-actions">
+                <span class="ui-button-secondary">Cancel</span>
+                <span class="ui-button-primary">Clear</span>
+            </div>
+
+        </div>
+
+        <div class="ui-notification">
+            The system cache is clear.
+        </div>
+
+    </div>
 
 </div>
 
-**Editorial rationale**
+*Illustrative interface mockups. Controls are shown
+for visual comparison and are not interactive.*
 
-- Identifies the cause of the validation error.
-- Provides a specific, actionable recovery instruction.
-- Uses consistent terminology and sentence case.
-- Removes unnecessary technical language.
+## Editorial evaluation
 
-## First-generation agent: recommendation B
-
-<div class="project-card" markdown="1">
-
-### Check the due date
-
-The due date must be on or after the start date.
-
-</div>
-
-**Editorial rationale**
-
-- Uses a concise, task-oriented title.
-- Clearly communicates the validation requirement.
-- Maintains consistent terminology.
-- Provides a shorter alternative without sacrificing
-  functional accuracy.
-
-## Editorial comparison
-
-| Evaluation criteria | Recommendation A | Recommendation B |
+| Interface element | Original wording | Editorial consideration |
 | --- | --- | --- |
-| Technical accuracy | Meets requirement | Meets requirement |
-| Sentence case | Consistent | Consistent |
-| Clarity | Explicitly identifies the issue | Clearly states the validation rule |
-| Tone | Direct and instructional | Conversational and concise |
-| Recovery guidance | Provides a direct instruction | Explains the required correction |
+| Confirmation button | Confirm | Identifies the confirmation process but does not explicitly identify the action being authorized. |
+| Success notification | Cache Cleared | Communicates completion but does not follow the sentence case and sentence structure adopted for this example. |
+
+Neither original element prevents the user from
+completing the task.
+
+The opportunity is to improve the interface through
+consistent editorial standards, actionable language,
+and contextual precision.
+
+## First-generation agent
+
+The first-generation agent provides two standards-aligned
+recommendations for each interface element, accompanied
+by editorial reasoning.
+
+### Confirmation button
+
+| Recommendation | Editorial rationale |
+| --- | --- |
+| Clear | Uses a concise action verb that corresponds directly to the dialog title. |
+| Clear cache | Explicitly identifies both the action and the affected resource. |
+
+### Success notification
+
+| Recommendation | Editorial rationale |
+| --- | --- |
+| The system cache is clear. | Provides a concise, complete sentence describing the resulting system state. |
+| The system cache was cleared for all users. | Explicitly communicates successful completion and the scope of the operation. |
+
+Both alternatives are technically appropriate.
+
+The designer must determine which wording is most
+effective within the surrounding interface context.
 
 ## Evaluating the first-generation approach
 
-Both recommendations satisfy the established writing
-requirements and accurately communicate the applicable
-product behavior.
+Providing multiple standards-aligned recommendations
+supports independent content creation and gives
+designers flexibility during individual design activities.
 
-However, they are not equally effective for every
-interface context.
+However, multiple acceptable alternatives can introduce
+inconsistency when applied across a large product
+interface.
 
-Providing multiple acceptable recommendations requires
-the designer to determine which option best supports
-the intended customer experience.
+Product-wide standardization requires a single preferred
+recommendation for each interface element, supported
+by contextual editorial reasoning.
 
-While this approach was effective for independent
-content creation, product-wide content standardization
-required a single source of truth.
-
-## Second-generation agent: preferred recommendation
+## Second-generation agent
 
 The second-generation methodology evaluates the
-specific interface context and produces one preferred
-recommendation supported by editorial rationale.
-
-<div class="project-card" markdown="1">
-
-### Due date is before the start date
-
-Select a due date that is on or after the start date.
-
-</div>
+interface context, surrounding information, and
+established writing standards to generate a single
+preferred recommendation.
 
 ### Standardized output
 
-| Field | Content |
-| --- | --- |
-| Accepted | Due date is before the start date. Select a due date that is on or after the start date. |
-| Reasoning | Identifies the specific validation issue, communicates the applicable requirement, provides an actionable recovery instruction, and maintains consistent terminology and sentence case. |
+| Interface element | Accepted | Reasoning |
+| --- | --- | --- |
+| Confirmation button | Clear | The dialog title already identifies the system cache. A concise action verb identifies the operation without repeating information. |
+| Success notification | The system cache is clear. | Uses sentence case and a complete sentence while accurately identifying the affected system resource. |
 
-### Why this recommendation is preferred
+The accepted recommendations establish a single
+source of truth for recommended interface wording.
+The accompanying rationale preserves the reasoning
+behind each editorial decision.
 
-The user has encountered a validation error while
-attempting to complete a task.
+## Documentation and interface alignment
 
-In this context, identifying the specific cause of
-the error and providing an explicit recovery instruction
-is more useful than presenting a general instruction
-to check the date.
+Interface content decisions also affect supporting
+product documentation.
 
-The recommendation therefore prioritizes:
+Consistent labels allow customers to follow documented
+procedures without having to interpret differences
+between the user guide and the application.
 
-- Contextual relevance.
-- Technical accuracy.
-- Actionable recovery guidance.
-- Editorial consistency.
-- Reduced ambiguity.
+The corresponding procedure would use the same
+interface terminology.
 
-The preferred recommendation establishes a single
-source of truth for recommended interface wording while
-preserving the reasoning behind the editorial decision.
+<div class="project-card" markdown="1">
 
-## Human editorial accountability
+### Clear system cache
 
-A single AI-generated recommendation does not eliminate
-the need for human verification.
+Clear the internal system cache for all users to free
+storage space. This action might temporarily affect
+performance for all users.
 
-The recommendation must still be evaluated against
-actual product behavior, established writing standards,
-and the intended customer experience before
-implementation.
+1. Go to **Admin portal > Options > Cache management**.
+2. Select **Clear cache**.
+3. When prompted, select **Clear** to confirm.
 
-The objective of the second-generation methodology
-is to reduce unnecessary editorial ambiguity,
-not to transfer final editorial accountability
-to artificial intelligence.
+   The system notifies you when the cache is cleared.
+
+</div>
+
+This alignment reinforces the relationship between
+technical communication, interface content design,
+and the overall customer experience.
 
 ## Verification safeguards
 
-Before implementing interface content, the reviewer
-should confirm that:
+Before implementing recommended interface content,
+the reviewer should confirm that:
 
 - The wording accurately reflects product behavior.
-- The recovery instruction is technically valid.
-- Terminology matches the surrounding interface.
-- The recommendation follows established writing standards.
-- No unsupported functionality or behavior has been
-  introduced.
-- The message is appropriate for its intended audience
-  and interface context.
+- Action labels identify the correct operation.
+- Notifications accurately communicate system status.
+- The scope of the action is preserved.
+- Terminology aligns with supporting documentation.
+- Recommendations follow established writing standards.
+- No unsupported functionality has been introduced.
 
-AI supports content creation and evaluation.
-Final editorial decisions remain human responsibilities.
+AI supports content creation and standardization.
+Final editorial accountability remains a human
+responsibility.
 
 ---
 
