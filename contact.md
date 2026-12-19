@@ -66,11 +66,11 @@ My primary areas of interest include:
     <a class="download-button"
        href="{{ '/assets/Ian_Kelley_Resume.pdf' | relative_url }}"
        download="Ian_Kelley_Resume.pdf">
-        Download résumé (PDF)
+        Download resume (PDF)
     </a>
 </p>
 
-[View my professional résumé](/resume/)
+[View my professional resume](/resume/)
 
 [Explore selected projects](/#selected-projects)
 
