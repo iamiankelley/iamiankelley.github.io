@@ -449,6 +449,31 @@ button:focus-visible {
 }
 
 /* ========================================
+   RESUME DOWNLOAD BUTTON
+   ======================================== */
+
+.download-button {
+    display: inline-block;
+    background-color: var(--color-teal);
+    color: var(--color-white);
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 12px 0;
+}
+
+.download-button:hover {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.download-button:focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 4px;
+}
+/* ========================================
    WORKFLOW DIAGRAMS
    ======================================== */
 
