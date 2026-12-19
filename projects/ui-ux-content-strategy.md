@@ -22,18 +22,25 @@ Cross-Functional Leadership · Editorial Governance ·
 Process Improvement
 
 <div class="metrics">
+
     <div class="metric">
-        <span class="metric-value">1</span>
-<span class="metric-label">
-    Preferred recommendation per interface element
-</span>
-    </div>
-    <div class="metric">
-        <span class="metric-value">~25%</span>
+        <h3>Self-service enablement</h3>
         <span class="metric-label">
-            Human spot-check of product-wide recommended changes
+            Enabled UI/UX designers to independently create
+            standards-aligned interface content, substantially
+            reducing routine writing requests.
         </span>
     </div>
+
+    <div class="metric">
+        <h3>Product-wide standardization</h3>
+        <span class="metric-label">
+            Completed and delivered a standardized UI content
+            inventory for Accruent TMS, with a reusable
+            methodology for additional products.
+        </span>
+    </div>
+
 </div>
 
 ## The challenge
