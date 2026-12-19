@@ -154,6 +154,41 @@ and quality assurance.
 | Designer implements the content. | Designer evaluates and selects appropriate wording. |
 | Additional requests require writer involvement. | Writer provides verification and consultation when needed. |
 
+## From content creation to content standardization
+
+The initial agent successfully enabled designers to
+generate standards-compliant interface content
+independently.
+
+However, providing two acceptable recommendations
+retained a degree of subjectivity in the final
+editorial decision.
+
+While this flexibility was valuable during individual
+design activities, product-wide content standardization
+required a more definitive approach.
+
+I recognized that adherence to writing standards alone
+did not necessarily establish the most appropriate
+wording for a specific interface context.
+
+The second-generation agent was designed to evaluate
+each interface element within its functional context
+and provide a single preferred recommendation, aligned
+with departmental writing standards and supported by
+editorial rationale.
+
+This established a single source of truth for
+recommended interface wording while preserving
+human verification and editorial accountability.
+| Capability | First-generation agent | Second-generation agent |
+| --- | --- | --- |
+| Objective | Enable independent content creation. | Establish product-wide content consistency. |
+| Scope | Individual UI content requests. | Product-wide UI content inventory. |
+| Output | Two standards-compliant recommendations. | One context-specific preferred recommendation. |
+| Editorial rationale | Explains each alternative. | Justifies the preferred recommendation. |
+| Human involvement | Designer selection and writer consultation. | Cross-platform verification and human editorial review. |
+| Knowledge management | Individual content decisions. | Single source of truth for recommended interface wording. |
 ## Product-wide interface content standardization
 
 The success of the self-service approach created an
